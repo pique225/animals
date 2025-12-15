@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>حيوانات – رعاية، تبني، وبيع</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <h2>حيوانات</h2>
+    <ul>
+      <li><a href="#home">الرئيسية</a></li>
+      <li><a href="#add-pet">أضف حيوانك</a></li>
+      <li><a href="#care">الرعاية الطبية</a></li>
+      <li><a href="#donate">التبرع</a></li>
+      <li><a href="#contact">اتصل بنا</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container">
+      <h1>اعتنِ • تبنى • حماية</h1>
+      <p>منصة محبّي الحيوانات الأليفة للرعاية، التبني، والدعم الطبي</p>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery">
+    <div class="container">
+      <h2>حيواناتنا</h2>
+      <div class="gallery-grid" id="galleryContainer">
+        <!-- سيتم إضافة الكروت تلقائيًا -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Add Pet Form -->
+  <section id="add-pet" class="form-section">
+    <div class="container">
+      <h2>أضف حيوانك</h2>
+      <form id="addPetForm">
+        <input type="text" id="petName" placeholder="اسم الحيوان" required>
+        <select id="petCategory" required>
+          <option value="">اختر التصنيف</option>
+          <option value="قط">قط</option>
+          <option value="كلب">كلب</option>
+          <option value="طائر">طائر</option>
+          <option value="ماشية">ماشية</option>
+        </select>
+        <select id="petPurpose" required>
+          <option value="">الغرض</option>
+          <option value="بيع">بيع</option>
+          <option value="تبني">تبني</option>
+          <option value="شراء">شراء</option>
+          <option value="تزاوج">تزاوج</option>
+        </select>
+        <input type="file" id="petImage" accept="image/*" required>
+        <input type="text" id="contactInfo" placeholder="رقم الواتساب أو الإيميل" required>
+        <button type="submit">إضافة الحيوان</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Medical Care -->
+  <section id="care" class="care-section">
+    <div class="container">
+      <h2>نصائح الرعاية الطبية</h2>
+      <div class="tips-grid">
+        <div class="tip-card">
+          <h3>🐱 القطط</h3>
+          <p>حافظ على التطعيمات. وفّر ماءً نظيفًا يوميًا. تجنّب النباتات السامة مثل الزنبق.</p>
+        </div>
+        <div class="tip-card">
+          <h3>🐶 الكلاب</h3>
+          <p>التمارين المنتظمة تمنع السمنة. نظّف أسنانها أسبوعيًا. استخدم وقاية من البراغيث شهريًا.</p>
+        </div>
+        <div class="tip-card">
+          <h3>🐮 الماشية</h3>
+          <p>وفّر مأوىً نظيفًا ومياهًا صالحة. طعّم ضد الأمراض الشائعة. راقب علامات المرض.</p>
+        </div>
+        <div class="tip-card">
+          <h3>🐦 الطيور</h3>
+          <p>نظّف القفص أسبوعيًا. قدّم فواكه وخضروات طازجة. تجنّب الأبخرة من الأواني اللاصقة.</p>
+        </div>
+      </div>
+
+      <h3 style="margin-top: 2rem;">أضف نصيحتك</h3>
+      <form id="addTipForm">
+        <textarea id="tipContent" placeholder="شارك نصيحتك الطبية..." required></textarea>
+        <button type="submit">إضافة النصيحة</button>
+      </form>
+
+      <div class="user-tips" id="userTipsContainer"></div>
+    </div>
+  </section>
+
+  <!-- Donate -->
+  <section id="donate" class="donate-section">
+    <div class="container">
+      <h2>ادعم جمعيات الحيوانات</h2>
+      <p>تواصل مع جهات تُنقذ وترعى الحيوانات المحتاجة</p>
+      <form id="donateForm">
+        <input type="text" placeholder="اسمك" required>
+        <input type="email" placeholder="بريدك الإلكتروني" required>
+        <textarea placeholder="رسالتك لجهة التبرع" required></textarea>
+        <button type="submit">إرسال الرسالة</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <h2>اتصل بنا</h2>
+      <p>دمشق، سوريا – مساكن برزة</p>
+      <div class="social-links">
+        <a href="https://wa.me/963998049617" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.facebook.com/share/1AJRwJWN25/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/hassan.dwi?igsh=OXNqYWxrdzhiMnNy" target="_blank"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 منصة حيوانات. مبنيّة بحب للحيوانات الأليفة.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
